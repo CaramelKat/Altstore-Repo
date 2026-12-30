@@ -1,0 +1,4 @@
+output
+*.json
+!apps.json
+!repo.json

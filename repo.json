@@ -1,0 +1,13 @@
+{
+    "name": "JemSoftware",
+    "identifier": "dev.jemsoftware",
+    "subtitle": "",
+    "description": "Welcome to my source! Here you'll find all of my apps.",
+    "iconURL": "https://tanuki.b-cdn.net/images/Twig/avatar.png",
+    "headerURL": "https://tanuk.us/grass.bmp",
+    "website": "https://jemsoftware.dev",
+    "featuredApps": ["dev.jemsoftware.tanukistash"],
+    "nsfw": true,
+    "apps": [],
+    "news": []
+}
