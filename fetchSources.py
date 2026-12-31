@@ -141,5 +141,5 @@ for repo_name, config in apps.items():
 repo['apps'] = apps_list
 
 Path("output").mkdir(exist_ok=True)
-with open('output/repo.json', 'w') as f:
+with open('output/index.html', 'w') as f:
     dump(repo, f, indent=2)
