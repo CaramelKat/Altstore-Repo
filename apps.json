@@ -7,7 +7,11 @@
         "localizedDescription": "Open source e621 client for iOS built with SwiftUI",
         "iconURL": "https://jemsoftware.dev/images/tanuki.png",
         "tintColor": "b2929c",
-        "screenshotURLs": [],
+        "screenshots": [
+            "https://github.com/user-attachments/assets/8a59d9dc-b809-468f-ab6c-3b704b88712e",
+            "https://github.com/user-attachments/assets/e0f29981-2f3d-42c2-b1e8-b221235865e9",
+            "https://github.com/user-attachments/assets/36517a4e-ed74-4ec8-8fd3-68241110e4b1"
+        ],
         "beta": false,
         "appPermissions": {
             "entitlements": [],
