@@ -2,3 +2,4 @@ output
 *.json
 !apps.json
 !repo.json
+.DS_STORE
