@@ -98,7 +98,7 @@ def find_ipa(assets: list[Asset]):
 
 def build_app_version(release: ReleaseInfo, asset: Asset, body: str):
     return {
-        'version': release.tagName,
+        'version': release.tagName.lstrip('v'),
         'date': release.createdAt,
         'localizedDescription': body,
         "minOSVersion": "16.0",
